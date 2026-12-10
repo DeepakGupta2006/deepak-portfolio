@@ -199,7 +199,7 @@ function Skills() {
                 onClick={() => setSelected(cat)}
                 className={`relative rounded-full px-4 py-2 text-xs sm:text-sm font-medium transition-all duration-300 ${
                   active
-                    ? "btn-grad shadow-[0_0_20px_rgba(6,182,212,0.4)]"
+                    ? "btn-grad shadow-[0_0_20px_rgba(var(--a-rgb),0.4)]"
                     : "glass t-muted hover:opacity-80"
                 }`}
               >
@@ -262,7 +262,7 @@ function Skills() {
                     transition={{ duration: 1, ease: "easeOut" }}
                     className="h-full rounded-full"
                     style={{
-                      background: `linear-gradient(90deg, #06b6d4, ${skill.glow})`,
+                      background: `linear-gradient(90deg, var(--accent), ${skill.glow})`,
                     }}
                   />
                 </div>

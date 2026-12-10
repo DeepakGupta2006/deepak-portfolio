@@ -8,6 +8,8 @@ import Skills from './components/Skills'
 import Projects from './components/Projects'
 import Resume from './components/Resume'
 import Contact from './components/Contact'
+import CustomCursor from "./components/CustomCursor";
+import CursorFX from "./components/CursorFX";
 import Background from './components/Background'
 
 function App() {
@@ -38,6 +40,8 @@ function App() {
     <div className="relative min-h-screen t-text selection:bg-cyan-500/30">
       {/* Theme background (grid / realistic night sky) */}
       <Background />
+      <CustomCursor />
+      <CursorFX />
 
       <AnimatePresence mode="wait">
         {loading && <LoadingScreen key="loader" />}
@@ -46,7 +50,7 @@ function App() {
       {/* Top scroll progress bar */}
       <motion.div
         style={{ scaleX }}
-        className="fixed top-0 left-0 right-0 z-[60] h-[3px] origin-left bg-gradient-to-r from-cyan-400 via-indigo-500 to-purple-500 shadow-[0_0_12px_rgba(34,211,238,0.8)]"
+        className="fixed top-0 left-0 right-0 z-[60] h-[3px] origin-left bg-gradient-to-r from-cyan-400 via-indigo-500 to-purple-500 shadow-[0_0_12px_rgba(var(--a-rgb),0.8)]"
       />
 
       {/* Cursor spotlight + ambient orbs (dimmed in light, hidden in realistic) */}
@@ -54,7 +58,7 @@ function App() {
         <div
           className="hidden md:block absolute inset-0 transition-opacity duration-300"
           style={{
-            background: `radial-gradient(650px circle at ${mousePos.x}px ${mousePos.y}px, rgba(6, 182, 212, 0.07), rgba(99, 102, 241, 0.03) 40%, transparent 80%)`,
+            background: `radial-gradient(650px circle at ${mousePos.x}px ${mousePos.y}px, rgba(var(--a-rgb), 0.07), rgba(var(--a3-rgb), 0.03) 40%, transparent 80%)`,
           }}
         />
         <div className="absolute -top-40 -left-40 h-96 w-96 rounded-full bg-cyan-500/10 blur-[130px]" />

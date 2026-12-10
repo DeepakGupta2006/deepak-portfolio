@@ -5,6 +5,7 @@ import {
   useState,
   type ReactNode,
 } from "react";
+import { applyPalette } from "../palettes";
 
 export type Theme = "light" | "dark" | "realistic";
 
@@ -30,6 +31,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     document.documentElement.setAttribute("data-theme", theme);
+    applyPalette(theme);
     try {
       localStorage.setItem("portfolio-theme", theme);
     } catch {

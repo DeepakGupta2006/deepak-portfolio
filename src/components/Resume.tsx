@@ -71,7 +71,7 @@ function Resume() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="lg:col-span-5 glass-panel rounded-3xl p-8 flex flex-col justify-between relative overflow-hidden shadow-[0_0_40px_-12px_rgba(6,182,212,0.25)]"
+            className="lg:col-span-5 glass-panel rounded-3xl p-8 flex flex-col justify-between relative overflow-hidden shadow-[0_0_40px_-12px_rgba(var(--a-rgb),0.25)]"
           >
             <div className="pointer-events-none absolute -top-24 -right-24 h-56 w-56 rounded-full bg-cyan-500/15 blur-3xl" />
 
@@ -91,7 +91,7 @@ function Resume() {
               <div className="my-10 flex justify-center">
                 <div className="relative group">
                   <div className="absolute -inset-3 rounded-full bg-gradient-to-r from-cyan-500 to-indigo-600 opacity-40 blur-xl group-hover:opacity-75 transition duration-500" />
-                  <div className="tile relative flex h-28 w-28 items-center justify-center rounded-3xl shadow-[0_0_30px_rgba(6,182,212,0.3)] group-hover:scale-105 transition duration-300">
+                  <div className="tile relative flex h-28 w-28 items-center justify-center rounded-3xl shadow-[0_0_30px_rgba(var(--a-rgb),0.3)] group-hover:scale-105 transition duration-300">
                     <FaFilePdf className="text-rose-500 text-5xl drop-shadow-[0_0_12px_rgba(244,63,94,0.6)]" />
                   </div>
                 </div>
@@ -118,7 +118,7 @@ function Resume() {
               <a
                 href="/Deepak.pdf"
                 download
-                className="btn-grad flex-1 inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3.5 text-sm font-semibold shadow-[0_0_25px_rgba(6,182,212,0.4)] hover:scale-[1.02] transition-all"
+                className="btn-grad flex-1 inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3.5 text-sm font-semibold shadow-[0_0_25px_rgba(var(--a-rgb),0.4)] hover:scale-[1.02] transition-all"
               >
                 <FaDownload />
                 <span>Download CV</span>
@@ -149,7 +149,7 @@ function Resume() {
                 {education.map((item, idx) => (
                   <div key={idx} className="relative pl-8">
                     <span
-                      className="absolute left-1 top-1.5 h-3.5 w-3.5 rounded-full border-2 shadow-[0_0_10px_#22d3ee]"
+                      className="absolute left-1 top-1.5 h-3.5 w-3.5 rounded-full border-2 shadow-[0_0_10px_rgb(var(--a-rgb))]"
                       style={{
                         background: "var(--bg)",
                         borderColor: "var(--accent)",

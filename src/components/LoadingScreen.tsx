@@ -52,7 +52,7 @@ export default function LoadingScreen() {
             animate={{ rotate: 360 }}
             transition={{ duration: 2, repeat: Infinity, ease: "linear" }}
             className="absolute inset-1 rounded-full border-2 border-transparent border-t-cyan-400 border-r-cyan-400/50"
-            style={{ filter: "drop-shadow(0 0 12px rgba(34,211,238,0.7))" }}
+            style={{ filter: "drop-shadow(0 0 12px rgba(var(--a-rgb),0.7))" }}
           />
 
           {/* Inner Counter-Clockwise Indigo Ring */}
@@ -60,7 +60,7 @@ export default function LoadingScreen() {
             animate={{ rotate: -360 }}
             transition={{ duration: 1.5, repeat: Infinity, ease: "linear" }}
             className="absolute inset-4 rounded-full border-2 border-transparent border-b-indigo-400 border-l-purple-400/60"
-            style={{ filter: "drop-shadow(0 0 10px rgba(99,102,241,0.6))" }}
+            style={{ filter: "drop-shadow(0 0 10px rgba(var(--a3-rgb),0.6))" }}
           />
 
           {/* Center Glass Core with Percentage */}
@@ -81,7 +81,7 @@ export default function LoadingScreen() {
             initial={{ width: "0%" }}
             animate={{ width: `${clamped}%` }}
             transition={{ ease: "easeOut", duration: 0.2 }}
-            style={{ boxShadow: "0 0 12px rgba(34,211,238,0.8)" }}
+            style={{ boxShadow: "0 0 12px rgba(var(--a-rgb),0.8)" }}
           />
         </div>
 

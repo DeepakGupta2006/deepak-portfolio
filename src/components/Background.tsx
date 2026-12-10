@@ -20,20 +20,19 @@ export default function Background() {
         className={fade(isLight)}
         style={{
           background: `
-            radial-gradient(45% 40% at 12% 12%, rgba(34,211,238,.38), transparent 70%),
-            radial-gradient(40% 40% at 88% 18%, rgba(139,92,246,.30), transparent 70%),
-            radial-gradient(45% 45% at 75% 92%, rgba(244,114,182,.22), transparent 70%),
-            radial-gradient(40% 40% at 8% 88%, rgba(59,130,246,.24), transparent 70%),
-            linear-gradient(180deg, #eaf3fb 0%, #f4f0fb 55%, #e4f3f6 100%)
+            radial-gradient(50% 45% at 12% 8%, rgba(var(--g1-rgb),.42), transparent 70%),
+            radial-gradient(45% 45% at 90% 14%, rgba(var(--g2-rgb),.38), transparent 70%),
+            radial-gradient(50% 50% at 82% 94%, rgba(var(--g3-rgb),.36), transparent 70%),
+            radial-gradient(42% 42% at 6% 90%, rgba(var(--g4-rgb),.32), transparent 70%),
+            linear-gradient(180deg, var(--bg-top) 0%, var(--bg) 52%, var(--bg-bottom) 100%)
           `,
         }}
       >
         <div
           className="absolute inset-0"
           style={{
-            backgroundImage:
-              "linear-gradient(rgba(15,23,42,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(15,23,42,.06) 1px, transparent 1px)",
-            backgroundSize: "48px 48px",
+            backgroundImage: "var(--pat-img)",
+            backgroundSize: "var(--pat-size)",
             WebkitMaskImage:
               "radial-gradient(ellipse at center, #000 40%, transparent 95%)",
             maskImage:
@@ -47,18 +46,19 @@ export default function Background() {
         className={fade(isDark)}
         style={{
           background: `
-            radial-gradient(60% 40% at 20% 0%, rgba(34,211,238,.10), transparent 70%),
-            radial-gradient(50% 40% at 90% 100%, rgba(139,92,246,.12), transparent 70%),
-            #050811
+            radial-gradient(55% 45% at 12% 4%, rgba(var(--g1-rgb),.34), transparent 70%),
+            radial-gradient(48% 45% at 92% 14%, rgba(var(--g2-rgb),.26), transparent 70%),
+            radial-gradient(55% 50% at 84% 96%, rgba(var(--g3-rgb),.30), transparent 70%),
+            radial-gradient(42% 42% at 4% 92%, rgba(var(--g4-rgb),.22), transparent 70%),
+            linear-gradient(180deg, var(--bg-top) 0%, var(--bg) 55%, var(--bg-bottom) 100%)
           `,
         }}
       >
         <div
           className="absolute inset-0"
           style={{
-            backgroundImage:
-              "linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px)",
-            backgroundSize: "45px 45px",
+            backgroundImage: "var(--pat-img)",
+            backgroundSize: "var(--pat-size)",
           }}
         />
       </div>

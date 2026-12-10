@@ -72,16 +72,16 @@ function Home() {
         className="star-layer absolute inset-0 opacity-60 pointer-events-none"
         style={{
           backgroundImage: `
-            radial-gradient(circle at 12% 22%, #22d3ee 1px, transparent 2px),
-            radial-gradient(circle at 28% 62%, #818cf8 1.5px, transparent 2.5px),
-            radial-gradient(circle at 52% 14%, #22d3ee 1px, transparent 2px),
-            radial-gradient(circle at 74% 72%, #c084fc 1.5px, transparent 2.5px),
-            radial-gradient(circle at 88% 28%, #22d3ee 1px, transparent 2px),
-            radial-gradient(circle at 18% 84%, #818cf8 2px, transparent 3px),
-            radial-gradient(circle at 82% 88%, #22d3ee 1.5px, transparent 2.5px),
-            radial-gradient(circle at 42% 8%, #22d3ee 1px, transparent 2px),
-            radial-gradient(circle at 64% 56%, #818cf8 1px, transparent 2px),
-            radial-gradient(circle at 35% 35%, #22d3ee 1.5px, transparent 2.5px)
+            radial-gradient(circle at 12% 22%, rgb(var(--a-rgb)) 1px, transparent 2px),
+            radial-gradient(circle at 28% 62%, rgb(var(--a3-rgb)) 1.5px, transparent 2.5px),
+            radial-gradient(circle at 52% 14%, rgb(var(--a-rgb)) 1px, transparent 2px),
+            radial-gradient(circle at 74% 72%, rgb(var(--a2-rgb)) 1.5px, transparent 2.5px),
+            radial-gradient(circle at 88% 28%, rgb(var(--a-rgb)) 1px, transparent 2px),
+            radial-gradient(circle at 18% 84%, rgb(var(--a3-rgb)) 2px, transparent 3px),
+            radial-gradient(circle at 82% 88%, rgb(var(--a-rgb)) 1.5px, transparent 2.5px),
+            radial-gradient(circle at 42% 8%, rgb(var(--a-rgb)) 1px, transparent 2px),
+            radial-gradient(circle at 64% 56%, rgb(var(--a3-rgb)) 1px, transparent 2px),
+            radial-gradient(circle at 35% 35%, rgb(var(--a-rgb)) 1.5px, transparent 2.5px)
           `,
           backgroundSize: "100% 100%",
         }}
@@ -106,7 +106,7 @@ function Home() {
           style={{ width: 380, height: 380, maxWidth: "62vw", maxHeight: "62vw" }}
         />
         <div
-          className="pointer-events-none absolute rounded-full border border-indigo-500/15 shadow-[inset_0_0_40px_rgba(99,102,241,0.06)]"
+          className="pointer-events-none absolute rounded-full border border-indigo-500/15 shadow-[inset_0_0_40px_rgba(var(--a3-rgb),0.06)]"
           style={{ width: 600, height: 600, maxWidth: "88vw", maxHeight: "88vw" }}
         />
 
@@ -126,7 +126,7 @@ function Home() {
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2, duration: 0.6 }}
-            className="glass t-accent mb-4 inline-flex items-center gap-2 rounded-full px-3.5 py-1 text-xs font-mono shadow-[0_0_20px_rgba(6,182,212,0.2)]"
+            className="glass t-accent mb-4 inline-flex items-center gap-2 rounded-full px-3.5 py-1 text-xs font-mono shadow-[0_0_20px_rgba(var(--a-rgb),0.2)]"
           >
             <HiSparkles className="t-accent animate-spin" style={{ animationDuration: "4s" }} />
             <span>Building Scalable Digital Experiences</span>
@@ -138,7 +138,7 @@ function Home() {
             transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
             className="hero-title font-display text-6xl sm:text-7xl md:text-8xl font-extrabold tracking-wider"
             style={{
-              filter: "drop-shadow(0 0 25px rgba(6, 182, 212, 0.45))",
+              filter: "drop-shadow(0 0 25px rgba(var(--a-rgb), 0.45))",
             }}
           >
             DEEPAK
@@ -158,7 +158,7 @@ function Home() {
           >
             <a
               href="#projects"
-              className="btn-grad group relative inline-flex items-center gap-2 overflow-hidden rounded-full px-6 py-2.5 text-sm font-semibold shadow-[0_0_25px_rgba(6,182,212,0.45)] transition-all duration-300 hover:scale-105 hover:shadow-[0_0_35px_rgba(99,102,241,0.65)]"
+              className="btn-grad group relative inline-flex items-center gap-2 overflow-hidden rounded-full px-6 py-2.5 text-sm font-semibold shadow-[0_0_25px_rgba(var(--a-rgb),0.45)] transition-all duration-300 hover:scale-105 hover:shadow-[0_0_35px_rgba(var(--a3-rgb),0.65)]"
             >
               <span>View Projects</span>
               <HiOutlineArrowDown className="transition-transform duration-300 group-hover:translate-y-0.5" />

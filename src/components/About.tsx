@@ -99,7 +99,7 @@ function About() {
             <div className="absolute -inset-4 rounded-[2.5rem] bg-gradient-to-tr from-cyan-500/30 via-indigo-500/25 to-purple-500/30 blur-2xl opacity-75 group-hover:opacity-100 transition-opacity duration-500" />
 
             {/* Main Photo Frame */}
-            <div className="float-animation relative w-72 h-80 sm:w-80 sm:h-96 rounded-[2rem] p-[2px] bg-gradient-to-b from-cyan-400 via-indigo-500 to-purple-600 shadow-[0_0_40px_-10px_rgba(6,182,212,0.5)]">
+            <div className="float-animation relative w-72 h-80 sm:w-80 sm:h-96 rounded-[2rem] p-[2px] bg-gradient-to-b from-cyan-400 via-indigo-500 to-purple-600 shadow-[0_0_40px_-10px_rgba(var(--a-rgb),0.5)]">
               <div
                 className="relative w-full h-full rounded-[calc(2rem-2px)] overflow-hidden"
                 style={{ background: "var(--bg)" }}

@@ -391,7 +391,7 @@ function Projects() {
               onClick={() => setViewMode("orbit")}
               className={`inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-medium transition-all ${
                 viewMode === "orbit"
-                  ? "btn-grad shadow-[0_0_15px_rgba(6,182,212,0.4)]"
+                  ? "btn-grad shadow-[0_0_15px_rgba(var(--a-rgb),0.4)]"
                   : "t-muted hover:opacity-80"
               }`}
             >
@@ -402,7 +402,7 @@ function Projects() {
               onClick={() => setViewMode("grid")}
               className={`inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-medium transition-all ${
                 viewMode === "grid"
-                  ? "btn-grad shadow-[0_0_15px_rgba(6,182,212,0.4)]"
+                  ? "btn-grad shadow-[0_0_15px_rgba(var(--a-rgb),0.4)]"
                   : "t-muted hover:opacity-80"
               }`}
             >
@@ -420,7 +420,7 @@ function Projects() {
             onMouseLeave={() => setOrbitPaused(false)}
           >
             <div
-              className="pointer-events-none absolute rounded-[100%] border border-dashed border-cyan-500/25 shadow-[inset_0_0_50px_rgba(6,182,212,0.07)]"
+              className="pointer-events-none absolute rounded-[100%] border border-dashed border-cyan-500/25 shadow-[inset_0_0_50px_rgba(var(--a-rgb),0.07)]"
               style={{ width: 840, height: 180 }}
             />
             <div className="relative w-full max-w-5xl" style={{ height: 460 }}>
