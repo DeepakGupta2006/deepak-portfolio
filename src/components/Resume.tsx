@@ -6,7 +6,6 @@ import {
   FaGraduationCap,
   FaCertificate,
 } from "react-icons/fa";
-import { HiSparkles } from "react-icons/hi2";
 
 const education = [
   {
@@ -52,10 +51,6 @@ function Resume() {
       <div className="max-w-6xl w-full mx-auto">
         {/* Header */}
         <div className="text-center max-w-2xl mx-auto mb-14">
-          <div className="chip inline-flex items-center gap-2 rounded-full px-3.5 py-1 text-xs font-mono uppercase tracking-widest mb-3">
-            <HiSparkles />
-            <span>Credentials & Curriculum Vitae</span>
-          </div>
           <h2 className="font-display text-4xl sm:text-5xl font-bold t-text">
             My <span className="text-gradient-cyber">Resume</span>
           </h2>

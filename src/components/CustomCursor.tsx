@@ -22,7 +22,7 @@ import { useEffect, useRef } from "react";
    Colours follow your theme (--accent). Hidden on phones/tablets.
    Over text you can select (class "cursor-text") it becomes a thin bar.
    ===================================================================== */
-export const CURSOR_STYLE: string = "arrow";
+export const CURSOR_STYLE: string = "off";
 
 type Mode = "normal" | "link" | "text";
 

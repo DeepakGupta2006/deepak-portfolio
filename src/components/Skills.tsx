@@ -20,7 +20,6 @@ import {
   SiOpenid,
 } from "react-icons/si";
 import { VscVscode } from "react-icons/vsc";
-import { HiCpuChip } from "react-icons/hi2";
 
 interface SkillItem {
   name: string;
@@ -176,10 +175,6 @@ function Skills() {
       <div className="max-w-6xl w-full mx-auto">
         {/* Header */}
         <div className="text-center max-w-2xl mx-auto mb-12">
-          <div className="chip inline-flex items-center gap-2 rounded-full px-3.5 py-1 text-xs font-mono uppercase tracking-widest mb-3">
-            <HiCpuChip className="text-sm" />
-            <span>Technical Arsenal</span>
-          </div>
           <h2 className="font-display text-4xl sm:text-5xl font-bold t-text">
             Skills & <span className="text-gradient-cyber">Technologies</span>
           </h2>

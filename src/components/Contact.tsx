@@ -98,10 +98,10 @@ function Contact() {
     >
       <div className="mx-auto my-auto w-full max-w-3xl">
         {/* Section pill */}
-        <div className="mb-10 flex items-center justify-center gap-4">
-          <span className="sec-line" />
-          <h2 className="sec-pill font-display text-sm sm:text-base">Contact</h2>
-          <span className="sec-line r" />
+        <div className="mb-10 text-center">
+          <h2 className="font-display text-4xl sm:text-5xl font-bold t-text">
+            Contact <span className="text-gradient-cyber">Me</span>
+          </h2>
         </div>
 
         <motion.div

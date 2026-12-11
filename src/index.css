@@ -586,3 +586,29 @@ html.cursor-on, html.cursor-on * { cursor: none !important; }
 .cur-drop[data-mode="link"] .ptr-drop { width: 34px; height: 34px; opacity: .9; }
 .cur-ptr[data-mode="text"] .cur-fast { transform: translate(-50%, -50%); }
 .cur-ptr[data-mode="text"] .cur-fast > * { display: none; }
+
+/* ================= THEME-TINTED CHIPS & BUTTONS ================= */
+.tchip, .pchip {
+  background: rgba(var(--a-rgb), 0.16);
+  border: 1px solid rgba(var(--a-rgb), 0.5);
+  color: var(--accent);
+  box-shadow: 0 0 14px -4px rgba(var(--a-rgb), 0.45);
+}
+[data-theme="light"] .tchip, [data-theme="light"] .pchip {
+  background: rgba(var(--a-rgb), 0.14);
+  border-color: rgba(var(--a-rgb), 0.55);
+  box-shadow: none;
+}
+.pbtn-line {
+  background: rgba(var(--a-rgb), 0.14);
+  border: 1px solid rgba(var(--a-rgb), 0.5);
+  color: var(--accent);
+  box-shadow: 0 0 16px -6px rgba(var(--a-rgb), 0.5);
+}
+.pbtn-line:hover { background: rgba(var(--a-rgb), 0.24); }
+.prow {
+  background: linear-gradient(135deg, rgba(var(--a-rgb), 0.14), var(--row-bg));
+  border-color: rgba(var(--a-rgb), 0.35);
+}
+[data-theme="light"] .prow { background: rgba(var(--a-rgb), 0.1); }
+.pbtn-fill { box-shadow: 0 8px 22px -6px rgba(var(--a-rgb), 0.6); }

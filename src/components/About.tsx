@@ -9,7 +9,7 @@ import {
   FaInstagram,
   FaWhatsapp,
 } from "react-icons/fa";
-import { HiAcademicCap, HiMapPin } from "react-icons/hi2";
+import { HiMapPin } from "react-icons/hi2";
 
 // Change this to your real location
 const LOCATION = "Bhiwandi, Maharashtra, India";
@@ -131,15 +131,14 @@ function About() {
           className="lg:col-span-7"
         >
           {/* Section Pill */}
-          <div className="chip inline-flex items-center gap-2 rounded-full px-3.5 py-1 text-xs font-mono uppercase tracking-widest mb-4">
-            <HiAcademicCap />
-            <span>Get To Know Me</span>
-          </div>
 
-          <h2 className="font-display text-4xl sm:text-5xl font-bold tracking-tight t-text mb-6">
+          <h2 className="font-display font-bold tracking-tight t-text mb-2 text-5xl sm:text-6xl">
+            About <span className="text-gradient-cyber text-2xl sm:text-3xl">Me</span>
+          </h2>
+          <h3 className="font-display text-2xl sm:text-3xl font-bold tracking-tight t-text mb-6">
             Crafting Scalable Backend &{" "}
             <span className="text-gradient-cyber">Modern Web Apps</span>
-          </h2>
+          </h3>
 
           <div className="space-y-4 t-muted text-base sm:text-lg leading-relaxed">
             <p>

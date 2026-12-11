@@ -1,8 +1,12 @@
+import type React from "react";
 import { motion } from "framer-motion";
 import { useEffect, useState } from "react";
+import { useTheme } from "../context/ThemeContext";
 
 export default function LoadingScreen() {
   const [percent, setPercent] = useState(0);
+  const { theme } = useTheme();
+  const real = theme === "realistic";
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -32,10 +36,10 @@ export default function LoadingScreen() {
       exit={{ opacity: 0, scale: 1.05, filter: "blur(10px)" }}
       transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
       className="fixed inset-0 z-[100] flex flex-col items-center justify-center overflow-hidden"
-      style={{ background: "var(--bg)" }}
+      style={{ ...(real ? { "--fa-400":"45 212 191","--fa-500":"20 184 166","--fi-400":"110 231 183","--fi-500":"52 211 153","--fp-400":"134 239 172","--fp-500":"74 222 128","--a-rgb":"45,212,191","--a3-rgb":"110,231,183" } as React.CSSProperties : {}), background: real ? "radial-gradient(circle at 50% 45%, #0b2a2c 0%, #06171a 70%)" : "var(--bg)" }}
     >
       {/* Background Radial Glow */}
-      <div className="pointer-events-none absolute h-80 w-80 rounded-full bg-gradient-to-tr from-cyan-500/20 via-indigo-500/15 to-purple-500/10 blur-[100px]" />
+      <div className="pointer-events-none absolute h-80 w-80 rounded-full bg-gradient-to-tr from-cyan-500/20 via-indigo-500/15 to-purple-500/10 blur-[100px]" style={real ? { background: "rgba(94,234,160,0.16)" } : undefined} />
 
       <div className="relative flex flex-col items-center">
         {/* Multi-Ring Cyber Spinner */}

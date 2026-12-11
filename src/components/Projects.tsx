@@ -14,7 +14,6 @@ import {
   FaShoppingCart,
 } from "react-icons/fa";
 import {
-  HiSparkles,
   HiOutlineSquares2X2,
   HiOutlineGlobeAlt,
   HiXMark,
@@ -372,10 +371,6 @@ function Projects() {
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
           <div>
-            <div className="chip inline-flex items-center gap-2 rounded-full px-3.5 py-1 text-xs font-mono uppercase tracking-widest mb-3">
-              <HiSparkles />
-              <span>Featured Work</span>
-            </div>
             <h2 className="font-display text-4xl sm:text-5xl font-bold t-text">
                interactive <span className="text-gradient-cyber">Projects</span>
             </h2>
